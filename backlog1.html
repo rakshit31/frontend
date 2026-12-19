@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+<style>
+#fullname
+{
+  color: blue;
+}
+</style>
+
+</head>
+<body>
+<div id="abc">
+  <h2>User Registration</h2>
+  <div id="xyz"> 
+    <p>Please fill in this form to create an account.</p>
+  </div>
+</div>
+
+<div>
+  <form action="/submit-form" method="POST">
+    <!-- Text and Email Inputs -->
+    <label for="fullname">Full Name:</label><br>
+    <input type="text" id="fullname" name="fullname" placeholder="Jane Doe" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <!-- Radio Buttons (Select one) -->
+    <p>Account Type:</p>
+    <input type="radio" id="personal" name="account_type" value="personal" checked> >
+    <label for="personal">Personal</label><br>
+    <input type="radio" id="business" name="account_type" value="business">
+    <label for="business">Business</label><br><br>
+
+    <!-- Dropdown Menu -->
+    <label for="country">Country:</label><br>
+    <select id="country" name="country">
+      <option value="select">Select your country</option> 
+      <option value="in">India</option>
+      <option value="us">United States</option>
+      <option value="uk">United Kingdom</option>
+    </select><br><br>
+
+    <!-- Multi-line Text Area -->
+    <label for="bio">Short Bio:</label><br>
+    <textarea id="bio" name="bio" rows="4" cols="30"></textarea><br><br>
+
+    <!-- Checkbox (True/False or multiple choices) -->
+    <input type="checkbox" id="terms" name="terms" required>
+    <label for="terms">I agree to the terms and conditions</label><br><br>
+
+    <!-- Submit Button -->
+    <button type="submit">Register</button>
+  </form>
+</div>
+</body>
+</html>

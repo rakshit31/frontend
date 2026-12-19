@@ -1,0 +1,196 @@
+<!-- <!-- <div id="college">college
+    <div id="classroom">classroom
+        <button id="student">click me</button>
+    </div>
+</div> 
+
+<script>
+//     document.getElementById("college").addEventListener("click", function()
+// {
+// console.log("college");
+// });
+
+document.getElementById("classroom").addEventListener("click", function()
+{
+console.log("classroom");
+});
+document.getElementById("student").addEventListener("click", function()
+{
+console.log("student");
+event.stopPropagation()
+});
+</script> -->
+
+
+<!-- 
+<form id="myForm">
+    <input type="text" placeholder="Enter Your Name">
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+    document.getElementById("myForm").addEventListener('submit', function(event)
+{
+    event.preventDefault();
+    alert("stopped !!")
+})
+</script> -->
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>student list</h2>
+    <ul id = "student">
+        <li>abc</li>
+        <li>xyz</li>
+        <li>mno</li>
+    </ul>
+
+    <script>
+        document.getElementById("student").addEventListener("click", function()
+    {
+        if(event.target.tagName === "LI") 
+    {
+        alert("cliced" + event.target.textContent)
+    } 
+
+    })
+
+    
+    let n = document.createElement("li")
+    n.textContent = "pqr"
+    document.getElementById('student').appendChild(n)
+    </script>
+ -->
+
+
+
+
+ <!-- <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student marks calculator</title>
+ </head>
+ <body>
+    <h2> calculate</h2>
+    <label>subject 1</label>
+    <input type="number" id="mark1">
+
+    <br>
+
+    <label>subject 2</label>
+    <input type="number" id="mark2">
+     <br>
+
+     <button onclick="calculate()">Calculate</button>
+
+     <h3 id="result"> Result will here</h3>
+
+
+     <script>
+
+        function add(a,b)
+        { -->
+        <!-- //     return a + b;
+        // }
+        // function calculate()
+        // {
+
+
+        //     let x=10;
+        //     let y=20;
+
+        //     let result= add(x,y)
+
+        //     console.log(result)
+
+            // let a = Number(document.getElementById('mark1').value)
+            // let b = Number(document.getElementById('mark2').value)
+
+            // let total = a+b
+
+            // let average = total/2;
+
+            // console.log("marks 1", a)
+            // console.log("marks 2", b)
+
+            // console.log("total", total);
+            // console.log('average', average)
+
+            // document.getElementById("result").innerHTML = "total marls" + total + "<br> Average Marks" + average;
+                                                        
+
+//         }
+//      </script>
+
+//  </body>
+//  </html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <script>
+
+        function add(a,b)
+        {
+            return a + b;
+        }
+        function calculate()
+        {
+
+
+            let x=10;
+            let y=20;
+
+            let result= add(x,y)
+
+            console.log(result)
+        }
+
+        calculate();
+    </script>
+ </body>
+ </html>

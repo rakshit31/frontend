@@ -1,0 +1,412 @@
+<!-- <!DOCTYPE html>
+<html>
+<body>
+
+<input id="username">
+
+<button id="btn">
+    Show Name  
+</button>
+
+<p id="output"></p>
+
+<script>
+
+const username = document.getElementById("username");
+const btn = document.getElementById("btn");
+const output = document.getElementById("output");
+
+btn.addEventListener("click", function() {
+
+    output.textContent =
+        username.value;
+
+});
+
+</script>
+
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<body>
+
+<textarea id="message"
+          placeholder="Type something..."
+          rows="5"
+          cols="40"></textarea>
+
+<p id="counter">
+    Characters: 0
+</p>
+
+<script>
+
+const message = document.getElementById("message"); 
+const counter = document.getElementById("counter");
+
+message.addEventListener("input", function() {
+
+if (message.value.length > 0) {
+    counter.textContent = "Characters: " + message.value.length;
+} else {
+    counter.textContent = "Characters: 0";
+} -->
+<!-- }); -->
+
+<!-- // message.addEventListener("input", function() {
+
+//     counter.textContent =
+//         "Characters: " + message.value.length;
+
+// }); -->
+
+<!-- </script>
+
+</body>
+</html> -->
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<body>
+
+<input id="name"
+       placeholder="Click inside">
+
+<script>
+
+const name = document.getElementById("name");
+
+name.addEventListener("focus", function() {
+
+    console.log("Input is focused");
+
+});
+
+</script>
+
+</body>
+</html>  -->
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+ <head>
+ <title>CSE Department</title>
+ </head>
+ <body>
+ <h1 id="title">Welcome, CSE Students</h1>
+ <ul class="subjects">
+ <li>Data Structures</li>
+ <li>DBMS</li>
+ </ul>
+ <script>
+    console.log(document.title); // "CSE Department" 
+console.log(document.body.children.length); // 2 (h1 and ul)
+const h1 = document.getElementById("title");
+console.log(h1.nodeType); // 1 -> element node
+console.log(h1.tagName); // "H1"
+console.log(h1.firstChild.nodeType); // 3 -> text node
+console.log(h1.firstChild.nodeValue); // "Welcome, CSE  Students"
+console.log(h1.parentNode !== document.body);// true
+
+
+const title = document.getElementById("title");
+const first = document.querySelector(".subjects li"); // first <li> only
+const all = document.querySelectorAll(".subjects li"); // every <li>
+const links = document.querySelectorAll("nav a[href^='http']");
+all.forEach((li, index) => console.log(index, li.textContent));
+console.log(all.length);
+// Convert to a real array when you need map/filter
+const names = [...all].map(li => li.textContent); // ["Data Structures", "DBMS"]
+
+
+const list = document.querySelector(".subjects");
+const second = list.children[1]; // <li>DBMS</li>
+console.log(list.firstElementChild.textContent); // "Data Structures"
+console.log(second.previousElementSibling.textContent);// "Data Structures
+console.log(second.nextElementSibling); // null (it is the last one)
+console.log(second.parentElement === list); // true
+console.log(second.closest("body").tagName);
+ </script>
+ </body>
+</html> -->
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en"> 
+<head>
+  
+    <title>Document</title>
+</head>
+
+<style>
+    .highlight
+    {
+        color: blue;
+        background-color: orange;
+        padding: 10px;
+    }
+</style>
+<body>
+    <h1 id = "heading">hello students</h1>
+    <p class ='para'>WElcome to JAVASCRipt</p>
+    <ul id="students">
+        <li>Rahul</li>
+    </ul>
+    <button onClick="highlight()">Highlight</button>
+    <script>
+        let heading = document.getElementById("heading")
+
+        let message = document.querySelector(".para")
+        console.log(heading.textContent)
+        console.log(message .textContent)
+        console.log(document.nodeType)
+        console.log(heading.nodeType)
+
+        let list = document.getElementById('students')
+        let student = document.createElement('li')
+        student.textContent = "priya"
+        list.appendChild(student)
+        // document.getElementById("para").remove( )
+
+        
+
+        function highlight()
+        {
+
+        document.getElementById("heading").classList.add("highlight")
+        
+
+        
+        }
+    
+    </script>
+    
+</body>
+</html> -->
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Dynamic Styling</title>
+</head>
+ <style>
+    .highlight
+    {
+        color: blue;  
+        padding: 40px;
+        border-radius: 10px;
+    }
+    .highlight1
+    {
+        color: brown;
+        background-color: yellowgreen;
+    }
+</style> -->
+<!-- <body>
+    <h1 id ="heading">Welcome to DOM</h1>
+    <h2 id="h1">welcome to javascript</h2>
+    <button onclick="changeColor()">change color</button>
+    
+    <script>
+        function changeColor() -->
+        <!-- {
+            // document.getElementById("heading").style.color = "blue"
+            // document.getElementById("heading").style.backgroundColor = "red"
+            // document.getElementById("heading").style.padding = "40px"
+            // document.getElementById("heading").style.borderRadius = "10px" 
+
+            // let heading =document.getElementById("heading")
+            // heading.classList.remove("highlight")
+
+            // let head = document.getElementById("h1")
+            // head.classList.add("highlight1")
+
+            document.getElementById("heading").textContent = "welcome to js"
+        } -->
+        
+
+    <!-- </script>
+</body>
+</html> --> 
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode</title>
+</head>
+<style>
+    body{
+        background-color: white;
+        color: black;
+    }
+    .dark
+    {
+        background-color: black;
+        color: white;
+    }
+</style>
+<body>
+    <h1>welcome to my website</h1>
+    <p>this is dark mode example</p>
+
+    <button onclick="changeMode()">Dark Mode</button>
+
+    <script>
+        function changeMode()
+        {
+                document.body.classList.toggle("dark")
+        }
+    </script>
+    
+</body>
+</html> -->
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="box">Original content</div>
+    <button onclick="changeContent()">Change Conetnt</button>
+    <script>
+        function changeContent()
+        {
+            document.getElementById("box").innerHTML = "<h2> Welcome </h2>"
+
+            
+        }
+    </script>
+</body>
+</html> -->
+
+<!-- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <div id="parent">original content
+    <h1>welcome to  node js</h1>
+    <p>node js working</p>
+    <p>typscript working  </p>
+ </div> -->
+
+
+
+
+
+
+
+ <!-- <div id="parent">parent
+    <button id="child">click me</button>
+ </div>
+ <script>
+    document.getElementById("parent").addEventListener("click", function()
+{
+    console.log("parent is clicked")
+})
+
+
+    document.getElementById("child").addEventListener("click", function()
+{
+    console.log("Button is clicked")
+    event.stopPropagation();
+})
+
+ </script> -->
+
+<div id=" college">college
+    <div id="classroom">classroom
+        <button id="student">click me</button>
+    </div>
+</div> 
+
+<script>
+    document.getElementById("college").addEventListener("click", function()
+{
+console.log("college");
+});
+
+document.getElementById("classroom").addEventListener("click", function()
+{
+console.log("classroom");
+});
+document.getElementById("student").addEventListener("click", function()
+{
+console.log("student");
+});
+</script>
